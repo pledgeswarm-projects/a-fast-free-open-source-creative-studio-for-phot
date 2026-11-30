@@ -1,0 +1,9 @@
+{
+  "name": "a-fast-free-open-source-creative-studio-for-phot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
